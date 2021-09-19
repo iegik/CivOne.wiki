@@ -1,15 +1,22 @@
   * [Home](Home)
-  * Contribution
+  * [CODE_OF_CONDUCT](CODE_OF_CONDUCT)
+  * [CODING_GUIDELINES](CODING_GUIDELINES)
+  * [Contribution](Contribution)
     * [Features Needing Work](Contribution~Features-Needing-Work)
     * [Packaging a Release](Contribution~Packaging-a-Release)
     * [Routines and Properties of Possible Interest](Contribution~Routines-and-Properties-of-Possible-Interest)
     * [Unit Testing](Contribution~Unit-Testing)
   * Documentation
     * [Annotated Screens with pointers to Source](Documentation~Annotated-Screens-with-pointers-to-Source)
+    * [Files and folders structure](Documentation~Files-and-folders-structure)
+    * [Settings](Documentation~Settings)
     * [Tasks](Documentation~Tasks)
-    * [The SRC folder](Documentation~The-SRC-folder)
   * FAQ
     * [Another](FAQ~Another)
+    * [How to build and run CivOne](FAQ~How-to-build-and-run-CivOne)
+      * [Linux](FAQ~How-to-build-and-run-CivOne~Linux)
+      * [Windows](FAQ~How-to-build-and-run-CivOne~Windows)
+      * [macOS](FAQ~How-to-build-and-run-CivOne~macOS)
     * [How to simply fork the Wiki page](FAQ~How-to-simply-fork-the-Wiki-page)
 
 

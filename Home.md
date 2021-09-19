@@ -9,6 +9,11 @@ You may also wish to examine the PDF and java files in the docs/CivFanatics fold
 If you have any corrections or questions about the material in this wiki, please submit an [issue](https://github.com/fire-eggs/CivOne/issues)!
 
 
+**Getting started**
+* [Contributing](https://github.com/SWY1985/CivOne/blob/master/docs/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/SWY1985/CivOne/blob/master/docs/CODE_OF_CONDUCT.md)
+* [Coding guidelines](https://github.com/SWY1985/CivOne/blob/master/docs/CODING_GUIDELINES.md)
+* [Readme](https://github.com/SWY1985/CivOne/blob/master/docs/README.md)
 ## Status
 * [Building Effects](https://github.com/SWY1985/CivOne/wiki/Status:-Building-Effects)
 * [World Wonder Effects](https://github.com/SWY1985/CivOne/wiki/Status:-World-Wonder-Effects)

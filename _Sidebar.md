@@ -7,8 +7,10 @@
     * [Routines and Properties of Possible Interest](Contribution~Routines-and-Properties-of-Possible-Interest)
     * [Unit Testing](Contribution~Unit-Testing)
   * Documentation
-    * [Annotated Screens with pointers to Source](Documentation~Annotated-Screens-with-pointers-to-Source)
     * [Files and folders structure](Documentation~Files-and-folders-structure)
+    * Screens
+      * [CityManager](Documentation~Screens~CityManager)
+      * [GamePlay](Documentation~Screens~GamePlay)
     * [Settings](Documentation~Settings)
     * [Tasks](Documentation~Tasks)
   * FAQ
